@@ -1,0 +1,76 @@
+html
+<!DOCTYPE HTML>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>MangaVerse</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: purple;
+    }
+    header {
+      background-color: purple;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    nav {
+      background-color: red;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: purple;
+    }
+    .producto {
+      display: inline-block;
+      background: white;
+      margin: 15px;
+      padding: 15px;
+      border-radius: 10px;
+      width: 200px;
+      box-shadow: 0 0 10px gray;
+      transition: transform 0.3s;
+    }
+    .producto:hover {
+      transform: scale(1.1);
+    }
+    img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    footer {
+      background-color: green;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bienvenidos a MangaVerse</h1>
+    <p>Un portal hacia otro mundo en webcomic</p>
+  </header>
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Catálogo</a>
+    <a href="#">Contacto</a>
+  </nav>
+  <div class="producto">
+    <img src="imagen.jpg" alt="Imagen de ejemplo">
+    <p>Ejemplo de producto</p>
+  </div>
+  <footer>
+    <p>&copy; 2026 MangaVerse - Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
